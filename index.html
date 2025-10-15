@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grade 10 History Mini App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Telegram Dark Style */
+        body {
+            background-color: #1e1e2d;
+            /* Telegram-style dark */
+            color: #fff;
+            font-family: sans-serif;
+            margin: 0;
+            padding: 20px;
+            user-select: none;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+        }
+
+        ::selection {
+            background: none;
+        }
+
+        html,
+        body {
+            height: 100%;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: #55acee;
+            /* Highlight for title */
+        }
+
+        p {
+            white-space: pre-wrap;
+            line-height: 1.6;
+            margin-top: 20px;
+            padding-top: 5px;
+            padding-bottom: 5px;
+        }
+
+        #content-wrapper {
+            max-width: 100%;
+            padding: 0;
+            margin: 0;
+        }
+
+        @media screen {
+            body:after {
+                content: '';
+                display: block;
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100vw;
+                height: 100vh;
+                pointer-events: none;
+                background: rgba(0, 0, 0, 0);
+                z-index: 9999;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="content-wrapper">
+        <h1 id="title">Initializing...</h1>
+        <p id="content">Waiting for Telegram Web App data...</p>
+    </div>
+
+    <!-- Telegram Web App SDK -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+    <script>
+        // History lesson topics for each deep link
+        const topics = {
+            "ab1gggggggggguukjnnnfhududhdhfhfhfhdhdhdteyeurtwjfitkgkgjgoyoyouljkhdncncmvmvhdfafarqrqrqwtweerdffhfjhfbdfbcbfbcbfbdbwfwfqeadzcsvdbdvsfafzcggggggab1gggggggggguukjnnnfhududhdhfhab1gggggggggguukjnnnfhududhdhfhfhfhdhdhdteyeurtwjfitkgkgjgoyoyouljkhdncncmvmvhdfafarqrqrqwtweerdffhfjhfbdfbcbfbcbfbdbwfwfqeadzcsvdbdvsfafzcggggggab1gggggggggguukjnnnfhududhdhfhfhfhdhdhdteyeurtwjfitkgkgjgoyoyouljkhdncncmvmvhdfafarqrqrqwtweerdffhfjhfbdfbcbfbcbfbdbwfwfqeadzcsvdbdvsfafzcgggggghhhhhjjjjjjjjjjjlllllllllllllllpppppppppppppppppppppppppppppppijihjfdhisccscncbvshiwdjxxsiajajxjxjhshsuqjsccghasdertrggfxvbnmmooplhteqazvavabxvbcgcssetxdfjfhdehejqfsvhsjrykfjsvbykfbfdfddssawwwedxcvafsvxbcncbncvmgmhmkhykpiipputuhdhsvshdhdhdbxvdbdbNewtonghggghghghghgh": {
+                title: "Unit 1",
+                content: `DEVELOPMENT OF CAPITALISM AND NATIONALISM 1815 to 1914 
+1.1 Features of Capitalism
+Capitalism has been the dominant economic system in the Western world since the collapse of feudalism.💰
+ከfeudalism መውደቅ በኋላ ካፒታሊዝም በምዕራቡ ዓለም ዋነኛው የኢኮኖሚ ሥርዓት ሆኖ ቆይቷል። 💰
+In the capitalist system, most means of production are privately owned.🏭
+በካፒታሊስት ሥርዓት ውስጥ፣ አብዛኛዎቹ means of production በግል የተያዙ ናችው። 🏭
+ይህ ማለት፡In capitalism, factories, farms, shops, and machines (these are called the means of production) are owned by individual people or companies, not the government. 🏭
+በካፒታሊዝም፣ ፋብሪካዎች፣ እርሻዎች፣ ሱቆች እና ማሽኖች የመሳሰሉ productን produce የምናረግባቸው(means of production) በመንግሥት ሳይሆን በግለሰብ ሰዎች ወይም በኩባንያዎች ባለቤትነት ስር ናቸው። 🏭
+👉 Example:
+ለምሳሌ እናንተ በዛ ጊዜ የጫማ ፋብሪካ እንዳላችሁ imagine አድርጉ። 👟
+ማሽኖቹን ትገዛላችሁ፣ ሠራተኞችን ትቀጥራላችሁ፣ እና ጫማዎቹን በትርፍ ትሸጣላችሁ። 💵
+ፋብሪካችሁ የግላችሁ ንግድ ነው። 🔒
+ጫማዎቹ በደንብ ከተሸጡ ብዙ ገንዘብ ታገኛላችሁ። ካልተሸጡ ግን ትከስራላችሁ። 📉ስለዚህ በገበያ ውስጥ በነጻነት መወዳደር ትችላላችሁ።
+So,የጫማ ፋብሪካ means of production ሲሆን ፋብሪካችሁ የግላችሁ ንግድ መሆኖ ደግሞ privately owned ይባላል።ይህን ደግሞ Capitalism እንለዋለን።
+The growth of capitalism was influenced significantly by the Industrial Revolution.⚙️
+የካፒታሊዝም እድገት በኢንዱስትሪ አብዮት(Industrial Revolution)ከፍተኛ ተጽዕኖ አሳድሮበታል። ⚙️
+The Industrial Revolution first started in England in the 18th century.
+የኢንዱስትሪ አብዮት በመጀመሪያ የተጀመረው በ18ኛው ክፍለ ዘመን በእንግሊዝ ነው።
+The great Industrial Revolution was mainly responsible for the tremendous economic transformation in Western Europe and the United States of America in the nineteenth century.📈
+የኢንዱስትሪ አብዮት በአሥራ ዘጠነኛው ክፍለ ዘመን በምዕራባዊ አውሮፓ እና በዩናይትድ ስቴትስ ኦፍ አሜሪካ ለተከሰተው ታላቅ የኢኮኖሚ ለውጥ ዋነኛው ምክንያት ነበር። 📈`
+           },
+            "ab2gggggggggguukjnnnfhududhdhfhfhfhdhdhdteyeurtwjfitkgkgjgoyoyouljkhdncncmvmvhdfafarqrqrqwtweerdffhfjhfbdfbcbfbcbfbdbwfwfqeadzcsvdbdvsfafzcggggggab1gggggggggguukjnnnfhududhdhfhab1gggggggggguukjnnnfhududhdhfhfhfhdhdhdteyeurtwjfitkgkgjgoyoyouljkhdncncmvmvhdfafarqrqrqwtweerdffhfjhfbdfbcbfbcbfbdbwfwfqeadzcsvdbdvsfafzcggggggab1gggggggggguukjnnnfhududhdhfhfhfhdhdhdteyeurtwjfitkgkgjgoyoyouljkhdncncmvmvhdfafarqrqrqwtweerdffhfjhfbdfbcbfbcbfbdbwfwfqeadzcsvdbdvsfafzcgggggghhhhhjjjjjjjjjjjlllllllllllllllpppppppppppppppppppppppppppppppijihjfdhisccscncbvshiwdjxxsiajajxjxjhshsuqjsccghasdertrggfxvbnmmooplhteqazvavabxvbcgcssetxdfjfhdehejqfsvhsjrykfjsvbykfbfdfddssawwwedxcvafsvxbcncbncvmgmhmkhykpiipputuhdhsvshdhdhdbxvdbdbNewtonghggghghghghgh": {
+                title: "Unit 1",
+                content: `THE DISCIPLINE OF HISTORY AND HUMAN EVOLUTION
+The transatlantic economy means trade and business between countries on both sides of the Atlantic Ocean — mainly Europe, Africa, and the Americas. 🚢
+አትላንቲክ አቋራጭ ኢኮኖሚ (The transatlantic economy) ማለት በአትላንቲክ ውቅያኖስ በሁለቱም በኩል ባሉ አገሮች — በዋናነት አውሮፓ፣ አፍሪካ እና አሜሪካ — መካከል የነበረው ንግድና የንግድ  ልውውጥ ነው። 🚢
+Transatlantic economy በአትላንቲክ ውቅያኖስ አቋርጦ ዕቃዎችንና ሰዎችን የመግዛት፣ የመሸጥና የመለዋወጥ ሥርዓት ነው። 🔄
+🧭 Example:
+Europe sent goods like cloth, guns, and metal to Africa. 🛍️
+አውሮፓ እንደ ጨርቅ፣ ሽጉጥ እና ብረት ያሉ ዕቃዎችን ወደ አፍሪካ ትልካለች። 🛍️
+Africa sent enslaved people to America. ⛓️
+አፍሪካ ባሪያዎችን(ሰዎችን) ወደ አሜሪካ ትልካለች። ⛓️
+America sent products like sugar, cotton, and tobacco to Europe. 🌿
+አሜሪካ እንደ ስኳር፣ ጥጥ እና ትምባሆ ያሉ ምርቶችን ወደ አውሮፓ ትልካለች። 🌿
+This trading system connected the three continents — that’s why it’s called “transatlantic” (meaning across the Atlantic). 🔗
+ይህ የንግድ ሥርዓት ሦስቱን አህጉራት ያገናኘ ነበር — ለዚህም ነው "አትላንቲክ አቋራጭ" (transatlantic) ተብሎ የተጠራው (ማለትም አትላንቲክ ውቂያኖስን አቋርጦ ስለሚከያድ)። 🔗
+Modern industrial capitalism arose from eighteenth-century transatlantic commerce. 🏭
+ዘመናዊው ኢንዱስትሪያል ካፒታሊዝም የመነጨው ከአሥራ ስምንተኛው ክፍለ ዘመን  transatlantic commerce ንግድ በኋላ ነው። 🏭
+Europeans made a large amount of money through their network of colonies and sugar, cotton, and tobacco plantations. 💰
+አውሮፓውያን በቅኝ ግዛት፣ በስኳር፣ በጥጥ እና በትምባሆ እርሻዎች አማካኝነት ከፍተኛ መጠን ያለው ገንዘብ አግኝተዋል። 💰
+These riches sometimes referred to as ‘capital’, were used to fund Europe’s industrialization. 💲
+እነዚህ ሀብቶች አንዳንድ ጊዜ 'ካፒታል' (capital) ተብለው የሚጠሩ ሲሆን፣ የአውሮፓን ኢንዱስትሪያላይዜሽን ለማሳደግ (ለመምራት) አገልግለዋል። 💲
+As a result, the transatlantic slave trade and plantation riches were important factors in the development of capitalism in Europe. 🌍
+በውጤቱም፣ transatlantic አቋራጭ የባሪያ ንግድ እና የእርሻ ሀብቶች በአውሮፓ ውስጥ ለካፒታሊዝም እድገት አስፈላጊ ነገሮች ነበሩ። 🌍
+For example, the slave trade delivered tremendous riches to British port towns such as Liverpool. ⛴️
+ለምሳሌ፣ የባሪያ ንግድ እንደ ሊቨርፑል (Liverpool) ለመሳሰሉት የብሪታንያ ወደብ ከተሞች እጅግ ከፍተኛ ሀብት አስገኝቷል። ⛴️
+Textile mills subsequently played a key part in the rise of the city of Manchester. 🏭
+በመቀጠልም የጨርቃጨርቅ ፋብሪካዎች (Textile mills) ማንቸስተር (Manchester) ከተማ በእድገት እንድትነሳ ቁልፍ ሚና ተጫውተዋል። 🏭
+The means of production in the capitalist system are owned by a small group of wealthy individuals known as capitalists or bourgeoisie. 💰
+በካፒታሊስት ሥርዓት ውስጥ ያሉ ምርት ማምረቻ ዘዴዎች (means of production) በካፒታሊስቶች (capitalists) ወይም ቡርዥዋዚ (bourgeoisie) በመባል በሚታወቁ ጥቂት ባለጸጎች ቁጥጥር ስር ነበሩ ። 💰
+The proletariat receive wages for their labour. 🧑‍🏭
+ፕሮሌታሪያት (proletariat - ሠራተኛው ክፍል) ለሥራቸው ደሞዝ ያገኛሉ። 🧑‍🏭`
+                      },
+                "ab3gggggggggguukjnnnfhududhdhfhfhfhdhdhdteyeurtwjfitkgkgjgoyoyouljkhdncncmvmvhdfafarqrqrqwtweerdffhfjhfbdfbcbfbcbfbdbwfwfqeadzcsvdbdvsfafzcggggggab1gggggggggguukjnnnfhududhdhfhab1gggggggggguukjnnnfhududhdhfhfhfhdhdhdteyeurtwjfitkgkgjgoyoyouljkhdncncmvmvhdfafarqrqrqwtweerdffhfjhfbdfbcbfbcbfbdbwfwfqeadzcsvdbdvsfafzcggggggab1gggggggggguukjnnnfhududhdhfhfhfhdhdhdteyeurtwjfitkgkgjgoyoyouljkhdncncmvmvhdfafarqrqrqwtweerdffhfjhfbdfbcbfbcbfbdbwfwfqeadzcsvdbdvsfafzcgggggghhhhhjjjjjjjjjjjlllllllllllllllpppppppppppppppppppppppppppppppijihjfdhisccscncbvshiwdjxxsiajajxjxjhshsuqjsccghasdertrggfxvbnmmooplhteqazvavabxvbcgcssetxdfjfhdehejqfsvhsjrykfjsvbykfbfdfddssawwwedxcvafsvxbcncbncvmgmhmkhykpiipputuhdhsvshdhdhdbxvdbdbNewtonghggghghghghgh": {
+                title: "Unit 1",
+                content: `THE DISCIPLINE OF HISTORY AND HUMAN EVOLUTIONThe creation of products and services in a capitalist economy is based on demand and supply, or free commerce and competition, as in a market economy. 🛒
+በካፒታሊስት ኢኮኖሚ ውስጥ የምርቶችና አገልግሎቶች መፈጠር በፍላጎትና አቅርቦት (demand and supply)፣ ወይም በነጻ ንግድና ውድድር ላይ የተመሠረተ ነው፤ ልክ እንደ ገበያ ኢኮኖሚ (market economy)። 🛒
+The government imposes fewer restriction and interferes less. 🏛️
+መንግሥት ትንሽ ገደብ ይጥላል እና ጣልቃ መግባቱ ይቀንሳል። 🏛️
+The capitalist economy differs from the socialist economy’s central planning structure, which is also known as a command economy. 🆚
+ካፒታሊስት ኢኮኖሚ ከሶሻሊስት ኢኮኖሚ  ይለያል፣ ይህም የcommand economy በመባልም ይታወቃል። 🆚
+A command economy is one in which the government is in charge of the economy. ✊
+command economy መንግሥት የኢኮኖሚውን ኃላፊነት የሚወስድበት ውይም የሚቆጣጠርበት  ነው። ✊
+It is also an economy in which the government controls the volume of production, their distribution and prices. 📝
+እንዲሁም መንግሥት የምርት መጠኑን(ምርቶች ምን ያህን እንደ ሚመረቱ)፣ ስርጭቱን እና ዋጋዎችን የሚቆጣጠርበት ኢኮኖሚ ነው። 📝
+Some features of capitalism (የካፒታሊዝም አንዳንድ ገጽታዎች) 💰
+Private property 🏠
+የግል ንብረት
+    |
+Competition 🤝
+ውድድር
+   |
+Market price determined by supply and demand ⚖️
+የገበያ ዋጋ አቅርቦትንና ፍላጎትን ይወስናል
+   |
+Profit motive 📈
+ትርፍ የማግኘት ተነሳሽነት
+   |
+No/less Government interference 🏛️
+መንግሥት ጣልቃ አለመግባት`
+            }
+        };
+
+        // Function to update page content
+        function updateContent(topicKey) {
+            const titleElement = document.getElementById("title");
+            const contentElement = document.getElementById("content");
+            const topic = topics[topicKey];
+
+            if (topic) {
+                titleElement.textContent = topic.title;
+                contentElement.textContent = topic.content;
+            } else {
+                titleElement.textContent = "Welcome to Grade 9 History tutorials – stay with us!";
+                contentElement.textContent = "";
+            }
+        }
+        document.addEventListener('DOMContentLoaded', () => {
+            let topicKey = null;
+
+            if (window.Telegram && window.Telegram.WebApp) {
+                window.Telegram.WebApp.ready();
+                if (Telegram.WebApp.initDataUnsafe?.start_param) {
+                    topicKey = Telegram.WebApp.initDataUnsafe.start_param;
+                }
+                Telegram.WebApp.setBackgroundColor('#1e1e2d');
+                Telegram.WebApp.setHeaderColor('#1e1e2d');
+            }
+            if (!topicKey) {
+                const urlParams = new URLSearchParams(window.location.search);
+                topicKey = urlParams.get("topic");
+            }
+            updateContent(topicKey);
+        });
+    </script>
+</body>
+</html>
+
